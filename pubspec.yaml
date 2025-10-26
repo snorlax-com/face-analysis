@@ -1,0 +1,44 @@
+name: flutter_face_analysis
+description: A Flutter app for face detection and animated line drawing using Google ML Kit (Android/iOS only).
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Google ML Kit for face detection
+  google_mlkit_face_detection: ^0.10.0
+  
+  # Image picker for camera and gallery
+  image_picker: ^1.0.7
+  
+  # Permission handling
+  permission_handler: ^11.0.1
+  
+  # Cupertino icons
+  cupertino_icons: ^1.0.2
+  
+  # Image processing for skin analysis
+  image: ^4.1.7
+  
+  # Math operations for skin analysis
+  vector_math: ^2.1.4
+  
+  # Firebase dependencies
+  firebase_core: ^4.2.0
+  firebase_storage: ^13.0.3
+  cloud_firestore: ^6.0.3
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
